@@ -1,0 +1,22 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-dark">Business Insurance</h2>
+    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf" 
+         class="img-fluid rounded my-4 shadow" alt="Business Insurance">
+    <p class="lead">Protect your company with our Business Insurance policies designed for 
+       small and large enterprises alike.</p>
+
+    <ul class="list-group my-3 text-start">
+      <li class="list-group-item">✔ Property & asset protection</li>
+      <li class="list-group-item">✔ Liability insurance</li>
+      <li class="list-group-item">✔ Employee protection coverage</li>
+    </ul>
+
+    <a href="{% url 'contact' %}" class="btn btn-dark mt-3">Get a Quote</a>
+    <a href="{% url 'services' %}" class="btn btn-outline-secondary mt-3">Back to Services</a>
+  </div>
+</section>
+{% endblock %}

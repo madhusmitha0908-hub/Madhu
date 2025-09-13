@@ -1,0 +1,31 @@
+{% extends 'main/base.html' %}
+{% block content %}
+
+<!-- Hero Section -->
+<section class="d-flex align-items-center text-white"
+         style="height: 90vh;
+                background: linear-gradient(#00000057, rgba(0,0,0,0.6)),
+                url(https://images.unsplash.com/photo-1604014237303-3e5f1e1a506a) 
+                no-repeat center center/cover;">
+  <div class="container text-center">
+    <h1 class="fw-bold display-4">Reliable Insurance For Any Purpose</h1>
+    <p class="lead mt-3">For nearly 20 years, we’ve prepared you for what’s next in life.
+       It’s our ambition to help you live yours.</p>
+    <div class="mt-4">
+      <a href="{% url 'services' %}" class="btn btn-light btn-lg me-2">Get a Quote</a>
+      <a href="{% url 'contact' %}" class="btn btn-outline-light btn-lg">Find an Agent</a>
+    </div>
+  </div>
+</section>
+
+<!-- Awards Section -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="fw-bold text-primary">Award Winning Company</h2>
+    <p class="lead">Since 2015, SecureLife has been serving policyholders – protecting businesses and families, mitigating risks, and ensuring a brighter tomorrow.</p>
+  </div>
+</section>
+
+{% endblock %}
+
+

@@ -1,0 +1,25 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-info">Vehicle Insurance</h2>
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70" 
+         class="img-fluid rounded my-4 shadow" alt="Vehicle Insurance">
+    <p class="lead">Vehicle insurance (also called motor insurance) is a contract between you and an insurance 
+        company that protects you financially against losses from accidents, theft, or other damages involving your vehicle.</p>
+
+    <ul class="list-group my-3 text-start">
+      <li class="list-group-item">✔ 1. Third-Party Liability Insurance (mandatory in India and most countries)
+                                    . Covers damages or injuries caused to another person, vehicle, or property.
+                                    . Does not cover damage to your own vehicle.
+                                    . Cheapest option, but limited protection.</li>
+      <li class="list-group-item">✔ Theft protection</li>
+      <li class="list-group-item">✔ Cashless garage network</li>
+    </ul>
+
+    <a href="{% url 'contact' %}" class="btn btn-info mt-3">Get a Quote</a>
+    <a href="{% url 'services' %}" class="btn btn-outline-secondary mt-3">Back to Services</a>
+  </div>
+</section>
+{% endblock %}

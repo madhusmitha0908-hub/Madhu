@@ -1,0 +1,21 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-info">Travel Insurance</h2>
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" 
+         class="img-fluid rounded my-4 shadow" alt="Travel Insurance">
+    <p class="lead">Travel worry-free with insurance that covers medical emergencies, lost luggage, and trip cancellations.</p>
+
+    <ul class="list-group my-3 text-start">
+      <li class="list-group-item">✔ Medical emergency coverage</li>
+      <li class="list-group-item">✔ Trip cancellation protection</li>
+      <li class="list-group-item">✔ Lost luggage reimbursement</li>
+    </ul>
+
+    <a href="{% url 'contact' %}" class="btn btn-info mt-3">Get a Quote</a>
+    <a href="{% url 'services' %}" class="btn btn-outline-secondary mt-3">Back to Services</a>
+  </div>
+</section>
+{% endblock %}

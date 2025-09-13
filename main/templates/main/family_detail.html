@@ -1,0 +1,23 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-primary">Family Insurance</h2>
+    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" 
+         class="img-fluid rounded my-4 shadow" alt="Family Insurance">
+    <p class="lead">Our Family Insurance plan covers your loved ones with life protection, 
+       medical assistance, and financial stability during uncertain times.</p>
+
+    <ul class="list-group my-3 text-start">
+      <li class="list-group-item">✔ Life coverage for family members</li>
+      <li class="list-group-item">✔ Emergency medical expenses</li>
+      <li class="list-group-item">✔ Education and child security benefits</li>
+    </ul>
+
+    <a href="{% url 'contact' %}" class="btn btn-primary mt-3">Get a Quote</a>
+    <a href="{% url 'services' %}" class="btn btn-outline-secondary mt-3">Back to Services</a>
+  </div>
+</section>
+{% endblock %}

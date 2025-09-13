@@ -1,0 +1,22 @@
+{% extends "main/base.html" %}
+
+{% block content %}
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold text-success">Health Insurance</h2>
+    <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df" 
+         class="img-fluid rounded my-4 shadow" alt="Health Insurance">
+    <p class="lead">Stay prepared for unexpected medical emergencies with our Health Insurance 
+       plans that keep you and your family secure.</p>
+
+    <ul class="list-group my-3 text-start">
+      <li class="list-group-item">✔ Cashless hospitalization</li>
+      <li class="list-group-item">✔ Affordable premium options</li>
+      <li class="list-group-item">✔ Critical illness coverage</li>
+    </ul>
+
+    <a href="{% url 'contact' %}" class="btn btn-success mt-3">Get a Quote</a>
+    <a href="{% url 'services' %}" class="btn btn-outline-secondary mt-3">Back to Services</a>
+  </div>
+</section>
+{% endblock %}
